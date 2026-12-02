@@ -146,7 +146,7 @@ Waffo 仍可能要求在控制台完成商户验证、企业资料和收款账�
 每个步骤输出执行结果和相关资源信息，结尾显示项目目录、网站地址及 GitHub 仓库等摘要。CLI 继续聚焦初始化，后续部署使用生成项目已有的工作流。
 
 生成的仓库使用 `origin` 指向新建的 GitHub 仓库，并使用 `upstream` 指向
-`https://github.com/MkFastHQ/mkfast-template.git`。由于模板历史会被保留，
+`https://github.com/yunhe-dev/mkfast-template.git`。由于模板历史会被保留，
 后续升级可以直接使用正常的 Git 合并，无需重新建立共同祖先。
 
 模板 `.env.example` 中声明的环境变量，如果当前 shell 中已经存在，会被复制到生成的 `.env` 和 `.env.production` 文件中。CLI 自动生成的 Cloudflare、D1、KV、base URL 和 auth secret 等值会优先生效。

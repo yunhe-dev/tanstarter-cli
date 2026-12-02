@@ -146,7 +146,7 @@ The setup flow:
 Each step prints its result and relevant resource details. The final summary shows the project directory, website, and repository. This CLI remains focused on initialization; later deployments use the generated repository's existing workflow.
 
 The generated repository uses `origin` for your new GitHub repository and
-`upstream` for `https://github.com/MkFastHQ/mkfast-template.git`. Because the
+`upstream` for `https://github.com/yunhe-dev/mkfast-template.git`. Because the
 template history is preserved, future template updates can use a normal Git
 merge instead of reconstructing a common ancestor.
 
